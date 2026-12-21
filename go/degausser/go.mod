@@ -5,7 +5,7 @@ go 1.25.0
 toolchain go1.27.5
 
 require (
-	github.com/mattn/go-zglob v0.0.8
+	github.com/mattn/go-zglob v0.0.9
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/net v0.57.0
 )
