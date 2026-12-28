@@ -53,3 +53,20 @@ is interpreted below. HIDDEN TEXT
 ### Using with Node.js
 
 It's recommended to use [jsdom](https://github.com/jsdom/jsdom) for a DOM implementation.
+
+### TypeScript
+
+Type definitions are bundled, so no `@types/degausser` package is needed. The
+`map` option narrows the return type:
+
+```ts
+import { degausser, getRangeFromOffset, MapEntry } from 'degausser'
+
+const text: string = degausser(document.body)
+const map: MapEntry[] = degausser(document.body, { map: true })
+const range: Range = getRangeFromOffset(0, 10, document, map)
+```
+
+The definitions use the standard DOM types (`Node`, `Document`, `Range`). When
+using a DOM implementation such as jsdom in Node.js, make sure those types are
+available in your project's `tsconfig.json` (`"lib": ["dom"]`).
