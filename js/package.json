@@ -15,6 +15,7 @@
     },
     "module": "src/degausser.js",
     "main": "dist/degausser.js",
+    "types": "src/degausser.d.ts",
     "files": [
         "README.md",
         "LICENSE",
